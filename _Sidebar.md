@@ -5,7 +5,7 @@
 -------------------------------		
 ####진행현황		
 - [ ] [angular-cli](angular-cli)		
-- [ ] [angular2모듈](angular2 모듈)		
+- [ ] [angular2 모듈](angular2 모듈)	
 - [ ] [개발방법론](개발방법론)		
 - [ ] [ES6](ES6)		
 
